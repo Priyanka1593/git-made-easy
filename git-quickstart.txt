@@ -1,0 +1,5 @@
+Git quick start
+
+git status shows which files are modified, untracked, or staged in your working directory.
+git add stages selected changes to prepare them for the next commit.
+git commit records staged changes as a permanent snapshot in repository history.
